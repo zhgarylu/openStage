@@ -1,0 +1,204 @@
+{
+  "week": "2026-W49",
+  "review_state": "pending",
+  "start": "2026-11-23T02:57:03.611031+00:00",
+  "end": "2026-11-30T03:37:44.577431+00:00",
+  "projects": [
+    {
+      "id": 1206390571,
+      "full_name": "debpalash/VoiceStudio",
+      "stars": 120425,
+      "delta7": 3851,
+      "growth_pct": 3.3,
+      "review_flags": [
+        "voice_clone"
+      ]
+    },
+    {
+      "id": 1346499044,
+      "full_name": "jub0t/Concat",
+      "stars": 23315,
+      "delta7": 3665,
+      "growth_pct": 18.7,
+      "review_flags": []
+    },
+    {
+      "id": 1195360525,
+      "full_name": "OpenMontageInc/OpenMontage",
+      "stars": 84329,
+      "delta7": 1882,
+      "growth_pct": 2.3,
+      "review_flags": []
+    },
+    {
+      "id": 770153867,
+      "full_name": "harry0703/MoneyPrinterTurbo",
+      "stars": 146614,
+      "delta7": 1510,
+      "growth_pct": 1.0,
+      "review_flags": []
+    },
+    {
+      "id": 589831718,
+      "full_name": "Comfy-Org/ComfyUI",
+      "stars": 149264,
+      "delta7": 1098,
+      "growth_pct": 0.7,
+      "review_flags": []
+    },
+    {
+      "id": 1145022970,
+      "full_name": "HBAI-Ltd/Toonflow-app",
+      "stars": 23233,
+      "delta7": 689,
+      "growth_pct": 3.1,
+      "review_flags": []
+    },
+    {
+      "id": 1302986554,
+      "full_name": "zenstory-ai/drama-skills",
+      "stars": 5219,
+      "delta7": 461,
+      "growth_pct": 9.7,
+      "review_flags": []
+    },
+    {
+      "id": 1325096132,
+      "full_name": "eternityspring/shuohao-skills",
+      "stars": 7339,
+      "delta7": 389,
+      "growth_pct": 5.6,
+      "review_flags": []
+    },
+    {
+      "id": 1398091865,
+      "full_name": "storytold/filmcraft",
+      "stars": 19245,
+      "delta7": 384,
+      "growth_pct": 2.0,
+      "review_flags": []
+    },
+    {
+      "id": 1057664813,
+      "full_name": "OpenBMB/VoxCPM",
+      "stars": 43122,
+      "delta7": 244,
+      "growth_pct": 0.6,
+      "review_flags": [
+        "voice_clone"
+      ]
+    },
+    {
+      "id": 1174289380,
+      "full_name": "Forget-C/Jellyfish",
+      "stars": 7460,
+      "delta7": 167,
+      "growth_pct": 2.3,
+      "review_flags": []
+    },
+    {
+      "id": 260117248,
+      "full_name": "WyattBlue/auto-editor",
+      "stars": 6226,
+      "delta7": 166,
+      "growth_pct": 2.7,
+      "review_flags": []
+    },
+    {
+      "id": 1152014383,
+      "full_name": "ArcReel/ArcReel",
+      "stars": 6852,
+      "delta7": 138,
+      "growth_pct": 2.1,
+      "review_flags": []
+    },
+    {
+      "id": 904490600,
+      "full_name": "krillinai/OpenCreator",
+      "stars": 14601,
+      "delta7": 108,
+      "growth_pct": 0.7,
+      "review_flags": []
+    },
+    {
+      "id": 1193300953,
+      "full_name": "dramaclaw/dramaclaw",
+      "stars": 7257,
+      "delta7": 98,
+      "growth_pct": 1.4,
+      "review_flags": []
+    },
+    {
+      "id": 699432836,
+      "full_name": "jianchang512/pyvideotrans",
+      "stars": 19897,
+      "delta7": 91,
+      "growth_pct": 0.5,
+      "review_flags": []
+    },
+    {
+      "id": 891705470,
+      "full_name": "Lightricks/LTX-Video",
+      "stars": 11539,
+      "delta7": 73,
+      "growth_pct": 0.6,
+      "review_flags": []
+    },
+    {
+      "id": 569959091,
+      "full_name": "modelscope/FunASR",
+      "stars": 21170,
+      "delta7": 71,
+      "growth_pct": 0.3,
+      "review_flags": []
+    },
+    {
+      "id": 1154273018,
+      "full_name": "xuanyustudio/LocalMiniDrama",
+      "stars": 2582,
+      "delta7": 62,
+      "growth_pct": 2.5,
+      "review_flags": []
+    },
+    {
+      "id": 871368615,
+      "full_name": "NVlabs/Sana",
+      "stars": 9920,
+      "delta7": 54,
+      "growth_pct": 0.5,
+      "review_flags": []
+    },
+    {
+      "id": 36648301,
+      "full_name": "OpenShot/openshot-qt",
+      "stars": 6861,
+      "delta7": 33,
+      "growth_pct": 0.5,
+      "review_flags": []
+    },
+    {
+      "id": 641795100,
+      "full_name": "modelscope/FunClip",
+      "stars": 6653,
+      "delta7": 31,
+      "growth_pct": 0.5,
+      "review_flags": []
+    },
+    {
+      "id": 652941996,
+      "full_name": "LykosAI/StabilityMatrix",
+      "stars": 9099,
+      "delta7": 30,
+      "growth_pct": 0.3,
+      "review_flags": []
+    },
+    {
+      "id": 818118661,
+      "full_name": "mcmonkeyprojects/SwarmUI",
+      "stars": 4837,
+      "delta7": 30,
+      "growth_pct": 0.6,
+      "review_flags": []
+    }
+  ]
+}
